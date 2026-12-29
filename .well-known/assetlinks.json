@@ -1,1 +1,16 @@
 
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.eslamelmasry.hasbo",
+      "sha256_cert_fingerprints": [
+        "FD:78:DF:6B:E2:A3:45:8E:9D:FA:49:88:D7:DF:3D:63:9F:8F:3A:5D:5A:F9:F5:0C:85:63:8D:12:7B:87:BB:56"
+      ]
+    }
+  }
+]
+
